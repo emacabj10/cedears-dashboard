@@ -1093,6 +1093,12 @@
       "rsi_reset": false,
       "override_sent": false,
       "tren_sent": false
+    },
+    "PEP": {
+      "is_silenced": true,
+      "rsi_hit_50": false,
+      "rsi_reset": false,
+      "posicion": "completa"
     }
   },
   "daily": {
@@ -1105,6 +1111,12 @@
       "DIA",
       "SPY"
     ],
-    "entradas": []
+    "entradas": [
+      {
+        "ticker": "PEP",
+        "price": "$135.04",
+        "hora": "15:42"
+      }
+    ]
   }
 }
