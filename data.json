@@ -2,15 +2,15 @@
   "updated": "2026-12-16T17:31:03Z",
   "quotes": {
     "AMD": {
-      "price": 436.2,
-      "rsi10": 48.18,
+      "price": 435.99,
+      "rsi10": 48.13,
       "rsi_prev": 42.69,
       "rsiW": 37.97,
       "ema200": 443.05,
       "emaTrend": "lateral",
       "emaSlope": -0.375,
-      "bb_lo": 376.42,
-      "bb_hi": 504.13,
+      "bb_lo": 376.41,
+      "bb_hi": 504.12,
       "bb_recov": false,
       "bb_below": false,
       "bb_above": false,
@@ -37,18 +37,20 @@
         42.86,
         40.66,
         42.69
-      ]
+      ],
+      "rsi_direction": "subiendo",
+      "promoted_by_div": false
     },
     "AMZN": {
-      "price": 247.88,
-      "rsi10": 40.25,
+      "price": 247.99,
+      "rsi10": 40.36,
       "rsi_prev": 43.62,
       "rsiW": 47.11,
       "ema200": 248.89,
       "emaTrend": "lateral",
       "emaSlope": 0.465,
-      "bb_lo": 243.91,
-      "bb_hi": 266.26,
+      "bb_lo": 243.93,
+      "bb_hi": 266.25,
       "bb_recov": false,
       "bb_below": false,
       "bb_above": false,
@@ -75,17 +77,19 @@
         45.28,
         46.46,
         43.62
-      ]
+      ],
+      "rsi_direction": "bajando",
+      "promoted_by_div": false
     },
     "BABA": {
-      "price": 82.89,
-      "rsi10": 34.38,
+      "price": 82.92,
+      "rsi10": 34.47,
       "rsi_prev": 34.39,
       "rsiW": 27.49,
       "ema200": 112.96,
       "emaTrend": "bajando",
-      "emaSlope": -4.764,
-      "bb_lo": 81.6,
+      "emaSlope": -4.763,
+      "bb_lo": 81.61,
       "bb_hi": 90.16,
       "bb_recov": false,
       "bb_below": false,
@@ -113,24 +117,26 @@
         44.76,
         39.87,
         34.39
-      ]
+      ],
+      "rsi_direction": "subiendo",
+      "promoted_by_div": false
     },
     "BNB": {
-      "price": 418.63,
-      "rsi10": 25.01,
+      "price": 418.43,
+      "rsi10": 24.97,
       "rsi_prev": 27.76,
-      "rsiW": 17.56,
+      "rsiW": 17.55,
       "ema200": 640.18,
       "emaTrend": "bajando",
-      "emaSlope": -5.17,
-      "bb_lo": 371.79,
-      "bb_hi": 587.47,
+      "emaSlope": -5.171,
+      "bb_lo": 371.75,
+      "bb_hi": 587.49,
       "bb_recov": false,
       "bb_below": false,
       "bb_above": false,
       "bb_squeeze": false,
       "bb_near_lo": false,
-      "poc_proxy": 481.42,
+      "poc_proxy": 481.19,
       "div_bullish": false,
       "price_prev": 430.6393737792969,
       "bb_lo_prev": 377.79,
@@ -151,18 +157,20 @@
         32.42,
         28.74,
         27.76
-      ]
+      ],
+      "rsi_direction": "bajando",
+      "promoted_by_div": false
     },
     "BRK.B": {
-      "price": 558.23,
-      "rsi10": 36.93,
+      "price": 558.18,
+      "rsi10": 36.86,
       "rsi_prev": 30.31,
       "rsiW": 56.14,
-      "ema200": 521.72,
+      "ema200": 521.71,
       "emaTrend": "subiendo",
       "emaSlope": 2.018,
-      "bb_lo": 556.29,
-      "bb_hi": 586.69,
+      "bb_lo": 556.28,
+      "bb_hi": 586.7,
       "bb_recov": true,
       "bb_below": false,
       "bb_above": false,
@@ -189,24 +197,26 @@
         35.39,
         36.49,
         30.31
-      ]
+      ],
+      "rsi_direction": "subiendo",
+      "promoted_by_div": false
     },
     "BTC": {
-      "price": 42856.98,
-      "rsi10": 25.33,
+      "price": 42863.89,
+      "rsi10": 25.34,
       "rsi_prev": 27.71,
       "rsiW": 13.27,
-      "ema200": 70129.42,
+      "ema200": 70129.49,
       "emaTrend": "bajando",
       "emaSlope": -5.711,
-      "bb_lo": 38112.11,
-      "bb_hi": 63050.19,
+      "bb_lo": 38113.31,
+      "bb_hi": 63049.68,
       "bb_recov": false,
       "bb_below": false,
       "bb_above": false,
       "bb_squeeze": false,
       "bb_near_lo": false,
-      "poc_proxy": 49285.53,
+      "poc_proxy": 49293.47,
       "div_bullish": false,
       "price_prev": 44234.39453125,
       "bb_lo_prev": 38810.39,
@@ -227,18 +237,20 @@
         34.38,
         30.44,
         27.71
-      ]
+      ],
+      "rsi_direction": "bajando",
+      "promoted_by_div": false
     },
     "DIA": {
-      "price": 478.72,
-      "rsi10": 26.61,
+      "price": 478.77,
+      "rsi10": 26.69,
       "rsi_prev": 24.73,
       "rsiW": 29.18,
       "ema200": 505.99,
       "emaTrend": "lateral",
       "emaSlope": -0.325,
-      "bb_lo": 476.37,
-      "bb_hi": 520.57,
+      "bb_lo": 476.38,
+      "bb_hi": 520.56,
       "bb_recov": true,
       "bb_below": false,
       "bb_above": false,
@@ -265,24 +277,26 @@
         32.64,
         29.25,
         24.73
-      ]
+      ],
+      "rsi_direction": "subiendo",
+      "promoted_by_div": false
     },
     "ETH": {
-      "price": 1313.72,
-      "rsi10": 26.26,
+      "price": 1313.58,
+      "rsi10": 26.25,
       "rsi_prev": 31.07,
       "rsiW": 16.4,
       "ema200": 2096.26,
       "emaTrend": "bajando",
       "emaSlope": -5.739,
-      "bb_lo": 1263.7,
-      "bb_hi": 1735.82,
+      "bb_lo": 1263.67,
+      "bb_hi": 1735.83,
       "bb_recov": false,
       "bb_below": false,
       "bb_above": false,
       "bb_squeeze": false,
       "bb_near_lo": false,
-      "poc_proxy": 1510.78,
+      "poc_proxy": 1510.62,
       "div_bullish": false,
       "price_prev": 1379.5850830078125,
       "bb_lo_prev": 1285.07,
@@ -303,24 +317,26 @@
         39.0,
         31.37,
         31.07
-      ]
+      ],
+      "rsi_direction": "bajando",
+      "promoted_by_div": false
     },
     "GOOGL": {
-      "price": 262.52,
-      "rsi10": 30.79,
+      "price": 262.67,
+      "rsi10": 30.97,
       "rsi_prev": 30.82,
       "rsiW": 29.66,
       "ema200": 316.32,
       "emaTrend": "bajando",
       "emaSlope": -2.429,
-      "bb_lo": 257.45,
-      "bb_hi": 300.64,
+      "bb_lo": 257.48,
+      "bb_hi": 300.62,
       "bb_recov": false,
       "bb_below": false,
       "bb_above": false,
       "bb_squeeze": false,
-      "bb_near_lo": true,
-      "poc_proxy": 301.9,
+      "bb_near_lo": false,
+      "poc_proxy": 301.96,
       "div_bullish": false,
       "price_prev": 262.57000732421875,
       "bb_lo_prev": 259.7,
@@ -341,11 +357,13 @@
         34.87,
         33.39,
         30.82
-      ]
+      ],
+      "rsi_direction": "subiendo",
+      "promoted_by_div": false
     },
     "KO": {
-      "price": 93.4,
-      "rsi10": 36.53,
+      "price": 93.39,
+      "rsi10": 36.52,
       "rsi_prev": 35.94,
       "rsiW": 54.14,
       "ema200": 86.52,
@@ -379,18 +397,20 @@
         39.85,
         36.4,
         35.94
-      ]
+      ],
+      "rsi_direction": "subiendo",
+      "promoted_by_div": false
     },
     "MCD": {
-      "price": 281.93,
-      "rsi10": 53.83,
+      "price": 281.99,
+      "rsi10": 53.95,
       "rsi_prev": 55.52,
       "rsiW": 61.72,
       "ema200": 275.01,
       "emaTrend": "lateral",
-      "emaSlope": 0.442,
+      "emaSlope": 0.443,
       "bb_lo": 271.48,
-      "bb_hi": 289.15,
+      "bb_hi": 289.16,
       "bb_recov": false,
       "bb_below": false,
       "bb_above": false,
@@ -417,18 +437,20 @@
         61.63,
         67.35,
         55.52
-      ]
+      ],
+      "rsi_direction": "bajando",
+      "promoted_by_div": false
     },
     "MELI": {
-      "price": 1410.27,
-      "rsi10": 38.44,
+      "price": 1410.93,
+      "rsi10": 38.59,
       "rsi_prev": 34.8,
       "rsiW": 32.13,
       "ema200": 1752.52,
       "emaTrend": "bajando",
-      "emaSlope": -3.404,
-      "bb_lo": 1345.81,
-      "bb_hi": 1565.8,
+      "emaSlope": -3.403,
+      "bb_lo": 1345.89,
+      "bb_hi": 1565.78,
       "bb_recov": false,
       "bb_below": false,
       "bb_above": false,
@@ -455,18 +477,20 @@
         43.62,
         38.71,
         34.8
-      ]
+      ],
+      "rsi_direction": "subiendo",
+      "promoted_by_div": false
     },
     "META": {
-      "price": 666.64,
-      "rsi10": 58.1,
+      "price": 666.59,
+      "rsi10": 58.08,
       "rsi_prev": 55.28,
       "rsiW": 52.32,
       "ema200": 639.45,
       "emaTrend": "lateral",
       "emaSlope": -0.129,
       "bb_lo": 573.1,
-      "bb_hi": 693.22,
+      "bb_hi": 693.21,
       "bb_recov": false,
       "bb_below": false,
       "bb_above": false,
@@ -493,18 +517,20 @@
         67.56,
         55.82,
         55.28
-      ]
+      ],
+      "rsi_direction": "subiendo",
+      "promoted_by_div": false
     },
     "MSFT": {
-      "price": 423.31,
-      "rsi10": 25.49,
+      "price": 423.48,
+      "rsi10": 25.63,
       "rsi_prev": 24.62,
       "rsiW": 33.44,
-      "ema200": 469.79,
+      "ema200": 469.8,
       "emaTrend": "lateral",
-      "emaSlope": -0.214,
-      "bb_lo": 416.31,
-      "bb_hi": 520.43,
+      "emaSlope": -0.213,
+      "bb_lo": 416.35,
+      "bb_hi": 520.41,
       "bb_recov": true,
       "bb_below": false,
       "bb_above": false,
@@ -531,11 +557,12 @@
         29.61,
         26.21,
         24.62
-      ]
+      ],
+      "rsi_direction": "subiendo"
     },
     "PEP": {
-      "price": 136.13,
-      "rsi10": 42.13,
+      "price": 136.11,
+      "rsi10": 42.06,
       "rsi_prev": 45.73,
       "rsiW": 47.7,
       "ema200": 140.9,
@@ -569,17 +596,19 @@
         28.87,
         50.33,
         45.73
-      ]
+      ],
+      "rsi_direction": "bajando",
+      "promoted_by_div": false
     },
     "QQQ": {
-      "price": 632.42,
-      "rsi10": 41.31,
+      "price": 632.29,
+      "rsi10": 41.23,
       "rsi_prev": 37.73,
       "rsiW": 30.56,
       "ema200": 676.55,
       "emaTrend": "lateral",
       "emaSlope": -0.962,
-      "bb_lo": 615.02,
+      "bb_lo": 615.0,
       "bb_hi": 676.94,
       "bb_recov": false,
       "bb_below": false,
@@ -607,18 +636,20 @@
         43.0,
         39.68,
         37.73
-      ]
+      ],
+      "rsi_direction": "subiendo",
+      "promoted_by_div": false
     },
     "SPY": {
-      "price": 692.26,
-      "rsi10": 30.88,
+      "price": 692.19,
+      "rsi10": 30.81,
       "rsi_prev": 27.21,
       "rsiW": 27.57,
       "ema200": 731.14,
       "emaTrend": "lateral",
       "emaSlope": -0.407,
-      "bb_lo": 685.79,
-      "bb_hi": 749.95,
+      "bb_lo": 685.77,
+      "bb_hi": 749.96,
       "bb_recov": true,
       "bb_below": false,
       "bb_above": false,
@@ -645,17 +676,19 @@
         34.28,
         30.73,
         27.21
-      ]
+      ],
+      "rsi_direction": "subiendo",
+      "promoted_by_div": false
     },
     "TSLA": {
-      "price": 361.71,
-      "rsi10": 42.17,
+      "price": 361.64,
+      "rsi10": 42.14,
       "rsi_prev": 44.21,
       "rsiW": 46.55,
       "ema200": 379.42,
       "emaTrend": "lateral",
       "emaSlope": 0.055,
-      "bb_lo": 328.49,
+      "bb_lo": 328.48,
       "bb_hi": 433.69,
       "bb_recov": false,
       "bb_below": false,
@@ -683,17 +716,19 @@
         34.14,
         42.18,
         44.21
-      ]
+      ],
+      "rsi_direction": "bajando",
+      "promoted_by_div": false
     },
     "V": {
-      "price": 420.8,
-      "rsi10": 44.51,
+      "price": 420.86,
+      "rsi10": 44.59,
       "rsi_prev": 39.63,
       "rsiW": 60.14,
       "ema200": 374.2,
       "emaTrend": "subiendo",
       "emaSlope": 2.925,
-      "bb_lo": 403.25,
+      "bb_lo": 403.26,
       "bb_hi": 445.23,
       "bb_recov": false,
       "bb_below": false,
@@ -721,11 +756,13 @@
         53.55,
         52.59,
         39.63
-      ]
+      ],
+      "rsi_direction": "subiendo",
+      "promoted_by_div": false
     },
     "WMT": {
-      "price": 120.49,
-      "rsi10": 28.21,
+      "price": 120.48,
+      "rsi10": 28.15,
       "rsi_prev": 27.4,
       "rsiW": 50.72,
       "ema200": 117.31,
@@ -759,11 +796,13 @@
         38.51,
         33.28,
         27.4
-      ]
+      ],
+      "rsi_direction": "subiendo",
+      "promoted_by_div": false
     },
     "GLD": {
-      "price": 331.77,
-      "rsi10": 40.2,
+      "price": 331.82,
+      "rsi10": 40.23,
       "rsi_prev": 46.31,
       "rsiW": 35.95,
       "ema200": 379.13,
@@ -797,7 +836,9 @@
         46.83,
         42.26,
         46.31
-      ]
+      ],
+      "rsi_direction": "bajando",
+      "promoted_by_div": false
     },
     "NU": {
       "price": 12.34,
@@ -835,11 +876,13 @@
         52.93,
         51.79,
         51.79
-      ]
+      ],
+      "rsi_direction": "bajando",
+      "promoted_by_div": false
     },
     "NVDA": {
-      "price": 119.74,
-      "rsi10": 28.18,
+      "price": 119.72,
+      "rsi10": 28.16,
       "rsi_prev": 27.44,
       "rsiW": 21.8,
       "ema200": 190.72,
@@ -873,18 +916,20 @@
         31.91,
         29.76,
         27.44
-      ]
+      ],
+      "rsi_direction": "subiendo",
+      "promoted_by_div": false
     },
     "AAPL": {
-      "price": 324.82,
-      "rsi10": 25.19,
+      "price": 324.73,
+      "rsi10": 25.13,
       "rsi_prev": 27.1,
       "rsiW": 45.11,
-      "ema200": 315.18,
+      "ema200": 315.17,
       "emaTrend": "subiendo",
       "emaSlope": 2.083,
-      "bb_lo": 328.4,
-      "bb_hi": 364.73,
+      "bb_lo": 328.38,
+      "bb_hi": 364.75,
       "bb_recov": false,
       "bb_below": true,
       "bb_above": false,
@@ -911,17 +956,19 @@
         36.01,
         30.76,
         27.1
-      ]
+      ],
+      "rsi_direction": "bajando",
+      "promoted_by_div": false
     },
     "INTC": {
-      "price": 52.0,
-      "rsi10": 38.62,
+      "price": 51.96,
+      "rsi10": 38.51,
       "rsi_prev": 36.81,
       "rsiW": 29.97,
       "ema200": 78.84,
       "emaTrend": "bajando",
-      "emaSlope": -5.671,
-      "bb_lo": 49.26,
+      "emaSlope": -5.672,
+      "bb_lo": 49.25,
       "bb_hi": 63.09,
       "bb_recov": false,
       "bb_below": false,
@@ -949,7 +996,9 @@
         41.79,
         37.61,
         36.81
-      ]
+      ],
+      "rsi_direction": "subiendo",
+      "promoted_by_div": false
     }
   },
   "cycles": {
@@ -1055,9 +1104,14 @@
   },
   "daily": {
     "date": "2026-12-16",
-    "signals": [],
-    "watchlist": [
+    "signals": [
       "SPY"
+    ],
+    "watchlist": [
+      "SPY",
+      "DIA",
+      "WMT",
+      "BRK.B"
     ],
     "entradas": []
   }
