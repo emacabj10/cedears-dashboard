@@ -1088,11 +1088,10 @@
       "tren_sent": false
     },
     "SPY": {
-      "is_silenced": false,
+      "is_silenced": true,
       "rsi_hit_50": false,
       "rsi_reset": false,
-      "override_sent": false,
-      "tren_sent": false
+      "posicion": "media"
     },
     "PEP": {
       "is_silenced": false,
@@ -1113,6 +1112,12 @@
       "WMT",
       "BRK.B"
     ],
-    "entradas": []
+    "entradas": [
+      {
+        "ticker": "SPY",
+        "price": "$692.19",
+        "hora": "16:18"
+      }
+    ]
   }
 }
