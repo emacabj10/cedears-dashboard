@@ -1080,11 +1080,10 @@
       "tren_sent": false
     },
     "DIA": {
-      "is_silenced": false,
+      "is_silenced": true,
       "rsi_hit_50": false,
       "rsi_reset": false,
-      "override_sent": false,
-      "tren_sent": false
+      "posicion": "completa"
     },
     "SPY": {
       "is_silenced": true,
@@ -1113,6 +1112,12 @@
       "AAPL",
       "BRK.B"
     ],
-    "entradas": []
+    "entradas": [
+      {
+        "ticker": "DIA",
+        "price": "$488.70",
+        "hora": "15:34"
+      }
+    ]
   }
 }
