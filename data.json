@@ -1100,6 +1100,12 @@
       "rsi_reset": false,
       "override_sent": false,
       "tren_sent": true
+    },
+    "WMT": {
+      "is_silenced": true,
+      "rsi_hit_50": false,
+      "rsi_reset": false,
+      "posicion": "completa"
     }
   },
   "daily": {
@@ -1109,6 +1115,12 @@
       "AAPL"
     ],
     "watchlist": [],
-    "entradas": []
+    "entradas": [
+      {
+        "ticker": "WMT",
+        "price": "$121.18",
+        "hora": "13:39"
+      }
+    ]
   }
 }
